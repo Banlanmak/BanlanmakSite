@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Animasyon 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Animasyon 1</h1>
+        <p id="stepMessage">YouTube kanalımıza abone ol!</p>
+        <button id="youtubeChannelBtn" onclick="goToChannel()">Abone Ol</button>
+        <div id="videoStep" style="display:none;">
+            <p>Videoyu beğen!</p>
+            <button id="youtubeVideoBtn" onclick="goToVideo()">Like At</button>
+        </div>
+        <div id="mediafireStep" style="display:none;">
+            <p>Dosyayı indir:</p>
+            <a id="mediafireLink" href="#" target="_blank">MediaFire Linki</a>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
